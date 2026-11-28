@@ -1,0 +1,115 @@
+# Builds the MailHub helper for Windows, macOS and Linux plus the Firefox
+# add-on package, and publishes them as a GitHub Release.
+#
+# How to use: push a tag such as v2.0.0
+#   (GitHub website: Releases → Draft a new release → "Choose a tag" → type v2.0.0 → Publish)
+# You can also run it by hand from the Actions tab ("Run workflow") to just build and test.
+name: Build & release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  helper:
+    name: Helper (${{ matrix.asset }})
+    runs-on: ${{ matrix.os }}
+    continue-on-error: ${{ matrix.optional }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            asset: mailhub-helper-windows.exe
+            optional: false
+          - os: macos-latest
+            asset: mailhub-helper-macos-arm64.zip
+            optional: false
+          - os: macos-15-intel
+            asset: mailhub-helper-macos-x64.zip
+            optional: true
+          - os: ubuntu-22.04
+            asset: mailhub-helper-linux-x64
+            optional: false
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PyInstaller
+        run: python -m pip install --upgrade pip pyinstaller
+
+      - name: Build one-file program
+        run: python -m PyInstaller --onefile --console --name mailhub-helper helper/mailhub_helper.py
+
+      - name: Smoke test (talks to the program like Firefox does)
+        shell: bash
+        run: |
+          if [ "$RUNNER_OS" = "Windows" ]; then BIN=dist/mailhub-helper.exe; else BIN=dist/mailhub-helper; fi
+          python tools/smoke_test.py "$BIN"
+
+      - name: Package
+        shell: bash
+        run: |
+          mkdir -p out
+          case "${{ matrix.asset }}" in
+            *.exe) cp dist/mailhub-helper.exe "out/${{ matrix.asset }}" ;;
+            *.zip) chmod +x dist/mailhub-helper && ditto -c -k --keepParent dist/mailhub-helper "out/${{ matrix.asset }}" ;;
+            *)     chmod +x dist/mailhub-helper && cp dist/mailhub-helper "out/${{ matrix.asset }}" ;;
+          esac
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.asset }}
+          path: out/${{ matrix.asset }}
+
+  addon:
+    name: Firefox add-on package
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build translations
+        run: python tools/build_locales.py
+      - name: Zip the add-on
+        run: |
+          VERSION=$(python -c "import json;print(json.load(open('extension/manifest.json'))['version'])")
+          mkdir -p out
+          cd extension && zip -r -X "../out/mailhub-$VERSION.xpi" . -x ".*"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: addon
+          path: out/*.xpi
+
+  release:
+    name: Publish GitHub Release
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: [helper, addon]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: files
+          merge-multiple: true
+      - run: ls -la files
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: files/*
+          generate_release_notes: true
+          body: |
+            ## Install MailHub
+            1. Install the add-on in Firefox (from addons.mozilla.org, or the `.xpi` below for testing).
+            2. Download the helper for your computer and open it once:
+               - **Windows:** `mailhub-helper-windows.exe`
+               - **Mac (Apple Silicon M1–M4):** `mailhub-helper-macos-arm64.zip`
+               - **Mac (Intel):** `mailhub-helper-macos-x64.zip`
+               - **Linux:** `mailhub-helper-linux-x64` (`chmod +x`, then run it once)
+            3. Restart Firefox and open MailHub → Accounts.
