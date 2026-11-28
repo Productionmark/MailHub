@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>MailHub</title>
+  <link rel="icon" href="icons/icon.svg">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/accounts.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="page-head">
+      <div class="brand"><img src="icons/icon.svg" alt=""><div><h1>MailHub</h1><p class="muted" data-i18n="accountsAndSettings"></p></div></div>
+      <a class="btn" href="dashboard.html">📬 <span data-i18n="openDashboard"></span></a>
+    </header>
+
+    <!-- helper -->
+    <section class="card block" id="helperCard">
+      <div class="block-head">
+        <h2 data-i18n="helperTitle"></h2>
+        <span id="helperStatus" class="pill" data-i18n="checking"></span>
+      </div>
+      <div id="helperBody"></div>
+    </section>
+
+    <!-- mailboxes -->
+    <section class="card block">
+      <div class="block-head">
+        <h2 data-i18n="yourMailboxes"></h2>
+        <button id="addBtn" class="primary">+ <span data-i18n="addMailbox"></span></button>
+      </div>
+      <div id="accList"></div>
+
+      <form id="form" class="form" hidden autocomplete="off" novalidate>
+        <h3 id="formTitle"></h3>
+
+        <!-- step 1 -->
+        <div id="step1" class="grid">
+          <label><span data-i18n="emailAddress"></span>
+            <input type="email" id="f_email" placeholder="you@example.com" required>
+          </label>
+          <label><span data-i18n="nameShown"></span>
+            <input type="text" id="f_label" data-i18n-placeholder="nameShownPlaceholder">
+          </label>
+        </div>
+        <div id="step1Actions" class="form-actions">
+          <button type="button" class="primary" id="continueBtn" data-i18n="continue"></button>
+          <button type="button" class="cancel" data-i18n="cancel"></button>
+          <span id="detectMsg" class="small muted"></span>
+        </div>
+
+        <!-- step 2 -->
+        <div id="step2" hidden>
+          <div class="detected" id="detected"></div>
+
+          <div id="secretBox">
+            <label><span id="secretLabel"></span>
+              <input type="password" id="f_secret" autocomplete="new-password">
+            </label>
+          </div>
+
+          <details id="advanced">
+            <summary data-i18n="serverSettings"></summary>
+            <div class="grid four">
+              <label><span data-i18n="imapServer"></span> <input type="text" id="f_host" placeholder="imap.example.com"></label>
+              <label><span data-i18n="port"></span> <input type="number" id="f_port" value="993"></label>
+              <label><span data-i18n="security"></span>
+                <select id="f_security"><option value="ssl">SSL/TLS</option><option value="starttls">STARTTLS</option></select>
+              </label>
+              <label><span data-i18n="username"></span> <input type="text" id="f_user" data-i18n-placeholder="usernamePlaceholder"></label>
+            </div>
+            <label><span data-i18n="webmailAddress"></span>
+              <input type="text" id="f_webmail" placeholder="https://">
+            </label>
+            <label class="inline"><input type="checkbox" id="f_spam"> <span data-i18n="includeSpam"></span></label>
+          </details>
+
+          <div class="colors-row">
+            <span class="muted small" data-i18n="colour"></span>
+            <div id="colors" class="colors"></div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="primary" id="saveBtn" data-i18n="saveAndTest"></button>
+            <button type="button" class="cancel" data-i18n="cancel"></button>
+            <span id="formMsg" class="small"></span>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <!-- settings -->
+    <section class="card block">
+      <div class="block-head"><h2 data-i18n="settings"></h2></div>
+      <div class="settings">
+        <h4 data-i18n="checking"></h4>
+        <label class="inline"><input type="checkbox" id="s_push"> <span><b data-i18n="instantTitle"></b> — <span data-i18n="instantText"></span></span></label>
+        <label class="inline"><span data-i18n="checkEvery"></span>
+          <select id="s_interval">
+            <option value="1">1 min</option><option value="2">2 min</option><option value="5">5 min</option>
+            <option value="10">10 min</option><option value="15">15 min</option><option value="30">30 min</option><option value="60">60 min</option>
+          </select>
+        </label>
+
+        <h4 data-i18n="notifications"></h4>
+        <label class="inline"><input type="checkbox" id="s_notify"> <span data-i18n="notifyNew"></span></label>
+        <label class="inline"><span data-i18n="sound"></span>
+          <select id="s_sound">
+            <option value="none" data-i18n="soundNone"></option>
+            <option value="chime" data-i18n="soundChime"></option>
+            <option value="bell" data-i18n="soundBell"></option>
+            <option value="pop" data-i18n="soundPop"></option>
+          </select>
+          <button type="button" id="testSound" class="icon" data-i18n-title="preview">▶</button>
+        </label>
+        <label class="inline"><input type="checkbox" id="s_quiet"> <span data-i18n="quietHours"></span>
+          <input type="time" id="s_quietFrom"> – <input type="time" id="s_quietTo">
+        </label>
+
+        <h4 data-i18n="display"></h4>
+        <label class="inline"><span data-i18n="badgeShows"></span>
+          <select id="s_badge"><option value="all" data-i18n="badgeAll"></option><option value="inbox" data-i18n="badgeInbox"></option></select>
+        </label>
+        <label class="inline"><input type="checkbox" id="s_markRead"> <span data-i18n="markReadOnOpen"></span></label>
+        <label class="inline"><input type="checkbox" id="s_images"> <span data-i18n="loadImagesSetting"></span></label>
+        <label class="inline"><input type="checkbox" id="s_containers"> <span data-i18n="containersSetting"></span></label>
+      </div>
+    </section>
+
+    <!-- microsoft -->
+    <section class="card block" id="msSection">
+      <details id="msDetails">
+        <summary><h2 style="display:inline" data-i18n="msTitle"></h2> <span class="muted small" data-i18n="msOnlyIf"></span></summary>
+        <div class="ms">
+          <p data-i18n="msIntro"></p>
+          <ol>
+            <li data-i18n="msStep1"></li>
+            <li data-i18n="msStep2"></li>
+            <li data-i18n="msStep3"></li>
+            <li data-i18n="msStep4"></li>
+            <li data-i18n="msStep5"></li>
+          </ol>
+          <label><span data-i18n="msClientId"></span>
+            <input type="text" id="msClientId" placeholder="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx">
+          </label>
+          <button id="msSave" class="primary" data-i18n="save"></button>
+        </div>
+      </details>
+    </section>
+
+    <!-- backup -->
+    <section class="card block">
+      <div class="block-head"><h2 data-i18n="backupTitle"></h2></div>
+      <p class="muted small" data-i18n="backupText"></p>
+      <div class="form-actions">
+        <button id="exportBtn">⬇ <span data-i18n="exportSettings"></span></button>
+        <button id="importBtn">⬆ <span data-i18n="importSettings"></span></button>
+        <input type="file" id="importFile" accept="application/json,.json" hidden>
+      </div>
+    </section>
+
+    <p class="muted small privacy" data-i18n="privacyNote"></p>
+    <p class="muted small privacy" id="about"></p>
+  </div>
+  <script src="lib/config.js"></script>
+  <script src="lib/providers.js"></script>
+  <script src="lib/common.js"></script>
+  <script src="accounts.js"></script>
+</body>
+</html>

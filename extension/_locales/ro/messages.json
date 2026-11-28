@@ -1,0 +1,605 @@
+{
+ "accountsAndSettings": {
+  "message": "Conturi și setări"
+ },
+ "accountsNeedAttention": {
+  "message": "$1 cont(uri) necesită atenție"
+ },
+ "active": {
+  "message": "Activ"
+ },
+ "addMailbox": {
+  "message": "Adaugă căsuță"
+ },
+ "allCaughtUp": {
+  "message": "Ești la zi!"
+ },
+ "allInboxes": {
+  "message": "Toate căsuțele"
+ },
+ "allRead": {
+  "message": "totul citit"
+ },
+ "alreadyAdded": {
+  "message": "Această adresă este deja în MailHub."
+ },
+ "appPassword": {
+  "message": "Parolă de aplicație"
+ },
+ "archive": {
+  "message": "Arhivează"
+ },
+ "attachmentHint": {
+  "message": "Deschide emailul în webmail pentru a descărca atașamentele"
+ },
+ "backupText": {
+  "message": "Salvează conturile și setările MailHub într-un fișier, de ex. pentru alt calculator. Parolele nu sunt incluse niciodată."
+ },
+ "backupTitle": {
+  "message": "Copie de rezervă"
+ },
+ "badgeAll": {
+  "message": "toate mesajele necitite"
+ },
+ "badgeInbox": {
+  "message": "doar Inbox"
+ },
+ "badgeShows": {
+  "message": "Numărul din bară arată"
+ },
+ "bridgePassword": {
+  "message": "Parola din Bridge"
+ },
+ "cancel": {
+  "message": "Anulează"
+ },
+ "checkAgain": {
+  "message": "Verifică din nou"
+ },
+ "checkEvery": {
+  "message": "Verifică și la fiecare"
+ },
+ "checkNow": {
+  "message": "Verifică acum"
+ },
+ "checking": {
+  "message": "Verificare"
+ },
+ "close": {
+  "message": "Închide"
+ },
+ "colour": {
+  "message": "Culoare"
+ },
+ "compose": {
+  "message": "Scrie"
+ },
+ "composeFrom": {
+  "message": "Scrie de pe:"
+ },
+ "confirmRemove": {
+  "message": "Elimini „$1” ($2) din MailHub?\n\nParola salvată și autentificarea din container se șterg. Emailurile tale rămân neatinse."
+ },
+ "connected": {
+  "message": "Conectat"
+ },
+ "containersSetting": {
+  "message": "Deschide fiecare căsuță în propriul container (rămâi conectat la mai multe conturi deodată)"
+ },
+ "continue": {
+  "message": "Continuă"
+ },
+ "createAppPassword": {
+  "message": "Creează parola de aplicație aici"
+ },
+ "date": {
+  "message": "Data"
+ },
+ "delete": {
+  "message": "Șterge"
+ },
+ "details": {
+  "message": "Detalii"
+ },
+ "detecting": {
+  "message": "Caut setările potrivite…"
+ },
+ "display": {
+  "message": "Afișare"
+ },
+ "doneArchive": {
+  "message": "$1 arhivate"
+ },
+ "doneSeen": {
+  "message": "$1 marcate ca citite"
+ },
+ "doneSpam": {
+  "message": "$1 mutate în Spam"
+ },
+ "doneTrash": {
+  "message": "$1 mutate în Coșul de gunoi"
+ },
+ "doneUnseen": {
+  "message": "$1 marcate ca necitite"
+ },
+ "downloadHelper": {
+  "message": "Descarcă programul ajutător"
+ },
+ "edit": {
+  "message": "Editează"
+ },
+ "editX": {
+  "message": "Editează $1"
+ },
+ "emailAddress": {
+  "message": "Adresa de email"
+ },
+ "errAccountNotFound": {
+  "message": "Contul nu a fost găsit."
+ },
+ "errHelperEmpty": {
+  "message": "Programul ajutător nu a răspuns."
+ },
+ "errNeedsSignin": {
+  "message": "Autentifică-te cu Microsoft pentru acest cont (pagina Conturi)."
+ },
+ "errNoHelper": {
+  "message": "Programul ajutător MailHub nu e instalat sau nu pornește"
+ },
+ "errNoJunk": {
+  "message": "Această căsuță nu are dosar Spam."
+ },
+ "errNoSecret": {
+  "message": "Nicio parolă salvată — editează căsuța și introdu-o din nou."
+ },
+ "exportSettings": {
+  "message": "Exportă"
+ },
+ "extDesc": {
+  "message": "Gmail, Outlook, Yahoo, iCloud și orice căsuță IMAP într-un singur loc: notificări instant, citește, arhivează, șterge sau marchează spam fără să deschizi fiecare webmail."
+ },
+ "extName": {
+  "message": "MailHub – Toate căsuțele tale"
+ },
+ "fix": {
+  "message": "Rezolvă"
+ },
+ "from": {
+  "message": "De la"
+ },
+ "getBridge": {
+  "message": "Descarcă Proton Mail Bridge"
+ },
+ "helperLinux1": {
+  "message": "Fă fișierul descărcat executabil (chmod +x) și rulează-l o dată într-un terminal."
+ },
+ "helperLinux2": {
+  "message": "Firefox din Snap sau Flatpak nu poate porni programe ajutătoare — folosește Firefox de la Mozilla sau pachetul distribuției."
+ },
+ "helperMac1": {
+  "message": "Dezarhivează și dă dublu clic pe mailhub-helper. Dacă macOS îl blochează: Setări sistem → Confidențialitate și securitate → Deschide oricum."
+ },
+ "helperMac2": {
+  "message": "O fereastră Terminal confirmă instalarea; o poți închide."
+ },
+ "helperOk": {
+  "message": "Programul ajutător $1 rulează ($2). Totul e pregătit."
+ },
+ "helperOld": {
+  "message": "Există o versiune nouă a programului ajutător — descarc-o din nou pentru notificări instant și citirea emailurilor."
+ },
+ "helperRestart": {
+  "message": "Repornește Firefox și revino pe această pagină."
+ },
+ "helperTitle": {
+  "message": "Programul ajutător MailHub"
+ },
+ "helperWhy": {
+  "message": "Firefox nu permite suplimentelor să se conecteze la serverele de email, așa că MailHub folosește un mic program ajutător gratuit. Instalează-l o singură dată:"
+ },
+ "helperWin1": {
+  "message": "Dă dublu clic pe fișierul descărcat. Dacă Windows spune „Windows a protejat PC-ul”, apasă Mai multe informații → Rulează oricum."
+ },
+ "helperWin2": {
+  "message": "Un mesaj confirmă instalarea (nu sunt necesare drepturi de administrator)."
+ },
+ "imagesBlocked": {
+  "message": "Imaginile externe sunt ascunse pentru a-ți proteja intimitatea."
+ },
+ "imapServer": {
+  "message": "Server IMAP"
+ },
+ "importFailed": {
+  "message": "Fișierul nu este o copie de rezervă MailHub."
+ },
+ "importPasswords": {
+  "message": "Editează o dată fiecare căsuță importată pentru a introduce parola."
+ },
+ "importSettings": {
+  "message": "Importă"
+ },
+ "imported": {
+  "message": "$1 căsuț(e) importate"
+ },
+ "inbox": {
+  "message": "Inbox"
+ },
+ "includeSpam": {
+  "message": "Arată și mesajele necitite din dosarul Spam"
+ },
+ "installHelperFirst": {
+  "message": "Instalează mai întâi programul ajutător MailHub (sus pe pagină)."
+ },
+ "instant": {
+  "message": "instant"
+ },
+ "instantText": {
+  "message": "primești emailurile noi imediat ce sosesc (dacă serverul permite)"
+ },
+ "instantTitle": {
+  "message": "Notificări instant"
+ },
+ "invalidEmail": {
+  "message": "Introdu o adresă de email validă."
+ },
+ "justNow": {
+  "message": "chiar acum"
+ },
+ "kbNextPrev": {
+  "message": "Emailul următor / anterior"
+ },
+ "kbOpen": {
+  "message": "Deschide emailul"
+ },
+ "kbSearch": {
+  "message": "Caută"
+ },
+ "kbSelect": {
+  "message": "Selectează"
+ },
+ "keepSaved": {
+  "message": "lasă gol pentru a o păstra pe cea salvată"
+ },
+ "keyboardShortcuts": {
+  "message": "Scurtături de tastatură"
+ },
+ "listen": {
+  "message": "Citește cu voce tare"
+ },
+ "loadImagesSetting": {
+  "message": "Arată mereu imaginile externe din emailuri (expeditorii pot afla când citești)"
+ },
+ "loading": {
+  "message": "Se încarcă…"
+ },
+ "mailbox": {
+  "message": "Căsuță"
+ },
+ "markRead": {
+  "message": "Marchează citit"
+ },
+ "markReadOnOpen": {
+  "message": "Marchează emailurile ca citite când le deschid în MailHub"
+ },
+ "markUnread": {
+  "message": "Marchează necitit"
+ },
+ "msBadId": {
+  "message": "Nu pare a fi un Application (client) ID."
+ },
+ "msClientId": {
+  "message": "Application (client) ID"
+ },
+ "msFailed": {
+  "message": "Autentificare Microsoft"
+ },
+ "msIntro": {
+  "message": "Microsoft permite aplicațiilor să citească emailul Outlook doar prin propria pagină de autentificare, așa că MailHub are nevoie de un ID de aplicație creat o singură dată (gratuit, ~5 minute):"
+ },
+ "msNeedId": {
+  "message": "Adaugă mai întâi un ID de aplicație Microsoft (secțiunea Outlook)."
+ },
+ "msOnlyIf": {
+  "message": "(doar pentru adrese Outlook, Hotmail sau Microsoft 365)"
+ },
+ "msOpening": {
+  "message": "Se deschide pagina de autentificare Microsoft. Termină acolo, apoi revino."
+ },
+ "msStep1": {
+  "message": "Deschide entra.microsoft.com, autentifică-te și mergi la App registrations (dacă se cere, creează un director/cont Azure gratuit)."
+ },
+ "msStep2": {
+  "message": "Apasă New registration, numește-l MailHub."
+ },
+ "msStep3": {
+  "message": "Tipuri de conturi: „Any organizational directory and personal Microsoft accounts”."
+ },
+ "msStep4": {
+  "message": "Redirect URI: Public client/native (mobile & desktop) → http://localhost, apoi Register."
+ },
+ "msStep5": {
+  "message": "Copiază Application (client) ID și lipește-l mai jos."
+ },
+ "msTitle": {
+  "message": "Configurare Outlook / Microsoft"
+ },
+ "nSelected": {
+  "message": "$1 selectate"
+ },
+ "nameShown": {
+  "message": "Numele afișat în MailHub"
+ },
+ "nameShownPlaceholder": {
+  "message": "ex. Personal, Serviciu"
+ },
+ "needPassword": {
+  "message": "Introdu parola."
+ },
+ "needServer": {
+  "message": "Introdu serverul IMAP."
+ },
+ "needsAttention": {
+  "message": "Necesită atenție"
+ },
+ "never": {
+  "message": "niciodată"
+ },
+ "newEmails": {
+  "message": "$1 emailuri noi"
+ },
+ "noMailboxesText": {
+  "message": "Adaugă Gmail, Outlook, Yahoo, iCloud sau orice altă căsuță pentru a vedea aici toate emailurile noi."
+ },
+ "noMailboxesTitle": {
+  "message": "Nicio căsuță încă"
+ },
+ "noMailboxesYet": {
+  "message": "Nicio căsuță încă. Apasă „Adaugă căsuță”."
+ },
+ "noSearchResults": {
+  "message": "Nimic nu se potrivește căutării"
+ },
+ "noUnread": {
+  "message": "niciun email necitit"
+ },
+ "noUnreadHere": {
+  "message": "Nu sunt emailuri necitite aici."
+ },
+ "notCheckedYet": {
+  "message": "Neverificat încă"
+ },
+ "notInstalled": {
+  "message": "Neinstalat"
+ },
+ "notifications": {
+  "message": "Notificări"
+ },
+ "notifyNew": {
+  "message": "Arată o notificare când sosește email nou"
+ },
+ "open": {
+  "message": "Deschide"
+ },
+ "openDashboard": {
+  "message": "Deschide panoul"
+ },
+ "openInWebmail": {
+  "message": "Deschide în webmail"
+ },
+ "openMailbox": {
+  "message": "Deschide această căsuță într-un tab nou"
+ },
+ "otherSystems": {
+  "message": "Alte sisteme"
+ },
+ "ownDomain": {
+  "message": "Domeniul tău"
+ },
+ "password": {
+  "message": "Parola"
+ },
+ "paused": {
+  "message": "În pauză"
+ },
+ "port": {
+  "message": "Port"
+ },
+ "preview": {
+  "message": "Ascultă"
+ },
+ "privacyNote": {
+  "message": "🔒 Parolele și tokenurile de autentificare sunt păstrate de programul ajutător în depozitul de parole al sistemului (Windows Credential Manager, macOS Keychain sau keyring-ul Linux), niciodată în Firefox. Emailurile circulă doar între calculatorul tău și furnizorii tăi — MailHub nu are servere."
+ },
+ "quietHours": {
+  "message": "Ore de liniște (fără notificări) de la"
+ },
+ "remove": {
+  "message": "Elimină"
+ },
+ "removed": {
+  "message": "$1 a fost eliminat"
+ },
+ "reply": {
+  "message": "Răspunde"
+ },
+ "save": {
+  "message": "Salvează"
+ },
+ "saveAndTest": {
+  "message": "Salvează și testează"
+ },
+ "savedButFailed": {
+  "message": "Salvat, dar testul a eșuat:"
+ },
+ "savingSecurely": {
+  "message": "Salvez parola în siguranță…"
+ },
+ "searchPlaceholder": {
+  "message": "Caută expeditor sau subiect…"
+ },
+ "security": {
+  "message": "Securitate"
+ },
+ "seeAllN": {
+  "message": "Vezi toate cele $1 în panou"
+ },
+ "selectAll": {
+  "message": "Selectează tot"
+ },
+ "serverSettings": {
+  "message": "Setări server și webmail"
+ },
+ "settings": {
+  "message": "Setări"
+ },
+ "settingsSaved": {
+  "message": "Setări salvate"
+ },
+ "setupAol": {
+  "message": "AOL cere o parolă de aplicație: Securitate cont AOL → Generează parolă de aplicație."
+ },
+ "setupCustom": {
+  "message": "Folosește parola obișnuită a căsuței. Verifică setările serverului de mai jos (firma de hosting te poate ajuta)."
+ },
+ "setupDaum": {
+  "message": "Activează IMAP în setările Daum Mail, apoi folosește parola."
+ },
+ "setupFastmail": {
+  "message": "Fastmail cere o parolă de aplicație: Settings → Privacy & Security → App passwords."
+ },
+ "setupGmail": {
+  "message": "Gmail cere o parolă de aplicație (16 litere), nu parola obișnuită. Activează verificarea în doi pași, apoi creeaz-o. Conturile de firmă/școală (Google Workspace) s-ar putea să nu permită asta."
+ },
+ "setupGmx": {
+  "message": "Activează „POP3/IMAP” în setările GMX (E-Mail → Settings → POP3/IMAP), apoi folosește parola."
+ },
+ "setupIcloud": {
+  "message": "iCloud cere o parolă specifică aplicației: Cont Apple → Autentificare și securitate → Parole specifice aplicațiilor."
+ },
+ "setupM365": {
+  "message": "Cont Microsoft 365 de firmă sau școală: autentifică-te cu Microsoft. Organizația ta s-ar putea să trebuiască să permită MailHub."
+ },
+ "setupMailru": {
+  "message": "Mail.ru cere o parolă pentru aplicații externe: Securitate → Parole pentru aplicații externe."
+ },
+ "setupNaver": {
+  "message": "Activează IMAP în setările Naver Mail. Cu verificare în doi pași, folosește o parolă de aplicație."
+ },
+ "setupNetease": {
+  "message": "Activează IMAP în setările 163/126 și folosește codul de autorizare (授权码) ca parolă."
+ },
+ "setupOutlook": {
+  "message": "Nu e nevoie de parolă: te autentifici pe pagina Microsoft după salvare."
+ },
+ "setupProton": {
+  "message": "Proton Mail funcționează prin aplicația gratuită Proton Mail Bridge. Instaleaz-o, autentifică-te și folosește parola IMAP afișată de Bridge."
+ },
+ "setupQq": {
+  "message": "Activează IMAP în setările QQ Mail și folosește codul de autorizare (授权码) ca parolă."
+ },
+ "setupWebde": {
+  "message": "Activează „POP3/IMAP” în setările WEB.DE, apoi folosește parola."
+ },
+ "setupYahoo": {
+  "message": "Yahoo cere o parolă de aplicație: Securitate cont → Generează parolă de aplicație."
+ },
+ "setupYandex": {
+  "message": "Yandex cere o parolă de aplicație (tip Mail) și IMAP activat în setări."
+ },
+ "setupZoho": {
+  "message": "Activează IMAP în setările Zoho Mail. Cu autentificare în doi pași, folosește o parolă de aplicație."
+ },
+ "showImages": {
+  "message": "Arată imaginile"
+ },
+ "signInMicrosoft": {
+  "message": "Autentificare cu Microsoft"
+ },
+ "sound": {
+  "message": "Sunet"
+ },
+ "soundBell": {
+  "message": "Clopoțel"
+ },
+ "soundChime": {
+  "message": "Melodie"
+ },
+ "soundNone": {
+  "message": "Fără"
+ },
+ "soundPop": {
+  "message": "Pop"
+ },
+ "spam": {
+  "message": "Spam"
+ },
+ "speakIntro": {
+  "message": "Email de la $1. Subiect: $2"
+ },
+ "srcGuess": {
+  "message": "Setări ghicite după domeniu — testează pentru confirmare."
+ },
+ "srcIspdb": {
+  "message": "Setări găsite în baza de date de furnizori Thunderbird."
+ },
+ "srcKnown": {
+  "message": "Setări completate automat."
+ },
+ "srcMx": {
+  "message": "Recunoscut după serverele de email ale domeniului."
+ },
+ "srcNotFound": {
+  "message": "Nu am găsit setările automat — completează serverul mai jos."
+ },
+ "srcProvider": {
+  "message": "Setări publicate de furnizorul tău de email."
+ },
+ "statusOk": {
+  "message": "$1 necitite · verificat $2"
+ },
+ "subtitleLine": {
+  "message": "$1 necitite · ultima verificare $2"
+ },
+ "support": {
+  "message": "Ajutor și sugestii"
+ },
+ "test": {
+  "message": "Testează"
+ },
+ "testOk": {
+  "message": "$1 funcționează ($2 dosare)"
+ },
+ "testing": {
+  "message": "Testez $1…"
+ },
+ "testingConnection": {
+  "message": "Testez conexiunea…"
+ },
+ "to": {
+  "message": "Către"
+ },
+ "tooBigNote": {
+  "message": "Emailul este foarte mare; o parte poate lipsi aici."
+ },
+ "truncatedNote": {
+  "message": "Se afișează cele mai noi 50 necitite pe dosar. Deschide căsuța pentru cele mai vechi."
+ },
+ "tryAnotherWord": {
+  "message": "Încearcă alt cuvânt."
+ },
+ "unreadCount": {
+  "message": "$1 necitite"
+ },
+ "username": {
+  "message": "Utilizator"
+ },
+ "usernamePlaceholder": {
+  "message": "de obicei adresa de email"
+ },
+ "webmailAddress": {
+  "message": "Adresa webmail (ce deschide „Deschide”)"
+ },
+ "yourMailboxes": {
+  "message": "Căsuțele tale"
+ }
+}

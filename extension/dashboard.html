@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>MailHub</title>
+  <link rel="icon" href="icons/icon.svg">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <div class="layout" id="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="icons/icon.svg" alt="">
+        <span>MailHub</span>
+      </div>
+      <div class="compose-wrap">
+        <button id="composeBtn" class="primary compose">✎ <span data-i18n="compose"></span></button>
+        <div id="composeMenu" class="menu card" hidden></div>
+      </div>
+      <nav id="nav" aria-label="Accounts"></nav>
+      <div class="side-foot">
+        <a class="btn" href="accounts.html">⚙ <span data-i18n="accountsAndSettings"></span></a>
+        <button class="ghost small" id="helpBtn" data-i18n-title="keyboardShortcuts">⌨ ?</button>
+      </div>
+    </aside>
+
+    <main class="list-col">
+      <header class="topbar">
+        <div class="title-wrap">
+          <h1 id="title"></h1>
+          <p class="muted small" id="subtitle"></p>
+        </div>
+        <div class="top-actions">
+          <input type="search" id="search" data-i18n-placeholder="searchPlaceholder">
+          <button id="refresh" class="icon" data-i18n-title="checkNow">⟳</button>
+        </div>
+      </header>
+
+      <div class="bulkbar card" id="bulkbar">
+        <label class="check"><input type="checkbox" id="selectAll"> <span id="selCount"></span></label>
+        <div class="bulk-actions">
+          <button data-op="seen" disabled>✓ <span data-i18n="markRead"></span></button>
+          <button data-op="archive" disabled>⬇ <span data-i18n="archive"></span></button>
+          <button data-op="trash" disabled>🗑 <span data-i18n="delete"></span></button>
+          <button data-op="spam" disabled>⚠ <span data-i18n="spam"></span></button>
+        </div>
+      </div>
+
+      <section id="alerts"></section>
+      <section id="list" class="list card" role="list"></section>
+    </main>
+
+    <section class="pane" id="pane" hidden aria-label="Email">
+      <div class="pane-bar">
+        <button class="icon ghost" id="paneClose" data-i18n-title="close">✕</button>
+        <div class="pane-actions">
+          <button id="pRead"></button>
+          <button id="pArchive">⬇ <span data-i18n="archive"></span></button>
+          <button id="pTrash" class="danger">🗑 <span data-i18n="delete"></span></button>
+          <button id="pSpam">⚠ <span data-i18n="spam"></span></button>
+          <button id="pListen" data-i18n-title="listen">🔊</button>
+          <button id="pOpen" data-i18n-title="openInWebmail">↗ <span data-i18n="reply"></span></button>
+        </div>
+      </div>
+      <div class="pane-scroll" id="paneScroll">
+        <h2 id="pSubject"></h2>
+        <div class="pane-meta" id="pMeta"></div>
+        <div id="pNotice"></div>
+        <div class="attachments" id="pAttach"></div>
+        <div class="mail-frame-wrap"><iframe id="pFrame" sandbox="allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" title="Email"></iframe></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="overlay" id="help" hidden>
+    <div class="card help-card">
+      <h3 data-i18n="keyboardShortcuts"></h3>
+      <table>
+        <tr><td><kbd>j</kbd> / <kbd>k</kbd></td><td data-i18n="kbNextPrev"></td></tr>
+        <tr><td><kbd>Enter</kbd> / <kbd>o</kbd></td><td data-i18n="kbOpen"></td></tr>
+        <tr><td><kbd>x</kbd></td><td data-i18n="kbSelect"></td></tr>
+        <tr><td><kbd>r</kbd></td><td data-i18n="markRead"></td></tr>
+        <tr><td><kbd>e</kbd></td><td data-i18n="archive"></td></tr>
+        <tr><td><kbd>#</kbd> / <kbd>Del</kbd></td><td data-i18n="delete"></td></tr>
+        <tr><td><kbd>!</kbd></td><td data-i18n="spam"></td></tr>
+        <tr><td><kbd>/</kbd></td><td data-i18n="kbSearch"></td></tr>
+        <tr><td><kbd>c</kbd></td><td data-i18n="compose"></td></tr>
+        <tr><td><kbd>Esc</kbd></td><td data-i18n="close"></td></tr>
+      </table>
+      <button id="helpClose" class="primary" data-i18n="close"></button>
+    </div>
+  </div>
+
+  <script src="lib/config.js"></script>
+  <script src="lib/providers.js"></script>
+  <script src="lib/common.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

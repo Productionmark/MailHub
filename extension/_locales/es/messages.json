@@ -1,0 +1,605 @@
+{
+ "accountsAndSettings": {
+  "message": "Cuentas y ajustes"
+ },
+ "accountsNeedAttention": {
+  "message": "$1 cuenta(s) requieren atención"
+ },
+ "active": {
+  "message": "Activa"
+ },
+ "addMailbox": {
+  "message": "Añadir buzón"
+ },
+ "allCaughtUp": {
+  "message": "¡Todo al día!"
+ },
+ "allInboxes": {
+  "message": "Todos los buzones"
+ },
+ "allRead": {
+  "message": "todo leído"
+ },
+ "alreadyAdded": {
+  "message": "Esta dirección ya está en MailHub."
+ },
+ "appPassword": {
+  "message": "Contraseña de aplicación"
+ },
+ "archive": {
+  "message": "Archivar"
+ },
+ "attachmentHint": {
+  "message": "Abre el correo en el webmail para descargar adjuntos"
+ },
+ "backupText": {
+  "message": "Guarda tus cuentas y ajustes de MailHub en un archivo, p. ej. para otro ordenador. Nunca incluye contraseñas."
+ },
+ "backupTitle": {
+  "message": "Copia de seguridad"
+ },
+ "badgeAll": {
+  "message": "todo el correo no leído"
+ },
+ "badgeInbox": {
+  "message": "solo Bandeja de entrada"
+ },
+ "badgeShows": {
+  "message": "El número de la barra cuenta"
+ },
+ "bridgePassword": {
+  "message": "Contraseña de Bridge"
+ },
+ "cancel": {
+  "message": "Cancelar"
+ },
+ "checkAgain": {
+  "message": "Comprobar de nuevo"
+ },
+ "checkEvery": {
+  "message": "Comprobar también cada"
+ },
+ "checkNow": {
+  "message": "Comprobar ahora"
+ },
+ "checking": {
+  "message": "Comprobación"
+ },
+ "close": {
+  "message": "Cerrar"
+ },
+ "colour": {
+  "message": "Color"
+ },
+ "compose": {
+  "message": "Redactar"
+ },
+ "composeFrom": {
+  "message": "Escribir desde:"
+ },
+ "confirmRemove": {
+  "message": "¿Quitar «$1» ($2) de MailHub?\n\nSe borran su contraseña guardada y su sesión del contenedor. Tus correos no se tocan."
+ },
+ "connected": {
+  "message": "Conectado"
+ },
+ "containersSetting": {
+  "message": "Abrir cada buzón en su propio contenedor (varias sesiones a la vez)"
+ },
+ "continue": {
+  "message": "Continuar"
+ },
+ "createAppPassword": {
+  "message": "Crea la contraseña de aplicación aquí"
+ },
+ "date": {
+  "message": "Fecha"
+ },
+ "delete": {
+  "message": "Borrar"
+ },
+ "details": {
+  "message": "Detalles"
+ },
+ "detecting": {
+  "message": "Buscando la configuración…"
+ },
+ "display": {
+  "message": "Visualización"
+ },
+ "doneArchive": {
+  "message": "$1 archivados"
+ },
+ "doneSeen": {
+  "message": "$1 marcados como leídos"
+ },
+ "doneSpam": {
+  "message": "$1 movidos a Spam"
+ },
+ "doneTrash": {
+  "message": "$1 movidos a la Papelera"
+ },
+ "doneUnseen": {
+  "message": "$1 marcados como no leídos"
+ },
+ "downloadHelper": {
+  "message": "Descargar el asistente"
+ },
+ "edit": {
+  "message": "Editar"
+ },
+ "editX": {
+  "message": "Editar $1"
+ },
+ "emailAddress": {
+  "message": "Correo electrónico"
+ },
+ "errAccountNotFound": {
+  "message": "No se encontró la cuenta."
+ },
+ "errHelperEmpty": {
+  "message": "El asistente no respondió."
+ },
+ "errNeedsSignin": {
+  "message": "Inicia sesión con Microsoft para esta cuenta (página Cuentas)."
+ },
+ "errNoHelper": {
+  "message": "El asistente de MailHub no está instalado o no arranca"
+ },
+ "errNoJunk": {
+  "message": "Este buzón no tiene carpeta de Spam."
+ },
+ "errNoSecret": {
+  "message": "No hay contraseña guardada: edita el buzón e introdúcela."
+ },
+ "exportSettings": {
+  "message": "Exportar"
+ },
+ "extDesc": {
+  "message": "Gmail, Outlook, Yahoo, iCloud y cualquier buzón IMAP en un solo lugar: avisos al instante; lee, archiva, borra o marca como spam sin abrir cada webmail."
+ },
+ "extName": {
+  "message": "MailHub – Todos tus correos"
+ },
+ "fix": {
+  "message": "Arreglar"
+ },
+ "from": {
+  "message": "De"
+ },
+ "getBridge": {
+  "message": "Obtener Proton Mail Bridge"
+ },
+ "helperLinux1": {
+  "message": "Haz ejecutable el archivo (chmod +x) y ejecútalo una vez en una terminal."
+ },
+ "helperLinux2": {
+  "message": "Firefox de Snap o Flatpak no puede iniciar asistentes: usa Firefox de Mozilla o el paquete de tu distribución."
+ },
+ "helperMac1": {
+  "message": "Descomprime y haz doble clic en mailhub-helper. Si macOS lo bloquea: Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente."
+ },
+ "helperMac2": {
+  "message": "Una ventana de Terminal confirma la instalación; puedes cerrarla."
+ },
+ "helperOk": {
+  "message": "Asistente $1 en marcha ($2). Todo listo."
+ },
+ "helperOld": {
+  "message": "Hay un asistente más nuevo: descárgalo de nuevo para tener avisos al instante y lectura de correos."
+ },
+ "helperRestart": {
+  "message": "Reinicia Firefox y vuelve a esta página."
+ },
+ "helperTitle": {
+  "message": "Asistente de MailHub"
+ },
+ "helperWhy": {
+  "message": "Firefox no deja que los complementos se conecten a servidores de correo, así que MailHub usa un pequeño asistente gratuito. Instálalo una vez:"
+ },
+ "helperWin1": {
+  "message": "Haz doble clic en el archivo. Si Windows dice «Windows protegió su PC», pulsa Más información → Ejecutar de todas formas."
+ },
+ "helperWin2": {
+  "message": "Un mensaje confirma la instalación (no hacen falta permisos de administrador)."
+ },
+ "imagesBlocked": {
+  "message": "Las imágenes remotas están ocultas para proteger tu privacidad."
+ },
+ "imapServer": {
+  "message": "Servidor IMAP"
+ },
+ "importFailed": {
+  "message": "Ese archivo no es una copia de MailHub."
+ },
+ "importPasswords": {
+  "message": "Edita una vez cada buzón importado para introducir su contraseña."
+ },
+ "importSettings": {
+  "message": "Importar"
+ },
+ "imported": {
+  "message": "$1 buzón(es) importados"
+ },
+ "inbox": {
+  "message": "Bandeja de entrada"
+ },
+ "includeSpam": {
+  "message": "Mostrar también lo no leído de Spam"
+ },
+ "installHelperFirst": {
+  "message": "Instala primero el asistente de MailHub (arriba en esta página)."
+ },
+ "instant": {
+  "message": "al instante"
+ },
+ "instantText": {
+  "message": "recibe el correo nuevo en cuanto llega (si el servidor lo permite)"
+ },
+ "instantTitle": {
+  "message": "Avisos al instante"
+ },
+ "invalidEmail": {
+  "message": "Introduce un correo válido."
+ },
+ "justNow": {
+  "message": "ahora mismo"
+ },
+ "kbNextPrev": {
+  "message": "Correo siguiente / anterior"
+ },
+ "kbOpen": {
+  "message": "Abrir correo"
+ },
+ "kbSearch": {
+  "message": "Buscar"
+ },
+ "kbSelect": {
+  "message": "Seleccionar"
+ },
+ "keepSaved": {
+  "message": "déjalo vacío para mantener la guardada"
+ },
+ "keyboardShortcuts": {
+  "message": "Atajos de teclado"
+ },
+ "listen": {
+  "message": "Leer en voz alta"
+ },
+ "loadImagesSetting": {
+  "message": "Mostrar siempre imágenes remotas (avisan al remitente de que lo leíste)"
+ },
+ "loading": {
+  "message": "Cargando…"
+ },
+ "mailbox": {
+  "message": "Buzón"
+ },
+ "markRead": {
+  "message": "Marcar leído"
+ },
+ "markReadOnOpen": {
+  "message": "Marcar como leído al abrir en MailHub"
+ },
+ "markUnread": {
+  "message": "Marcar no leído"
+ },
+ "msBadId": {
+  "message": "No parece un Application (client) ID."
+ },
+ "msClientId": {
+  "message": "Application (client) ID"
+ },
+ "msFailed": {
+  "message": "Inicio de sesión de Microsoft"
+ },
+ "msIntro": {
+  "message": "Microsoft solo permite leer el correo de Outlook mediante su propia página de inicio de sesión, así que MailHub necesita un ID de aplicación que creas una vez (gratis, unos 5 minutos):"
+ },
+ "msNeedId": {
+  "message": "Primero añade un ID de aplicación de Microsoft (sección de Outlook)."
+ },
+ "msOnlyIf": {
+  "message": "(solo para direcciones Outlook, Hotmail o Microsoft 365)"
+ },
+ "msOpening": {
+  "message": "Se abre la página de Microsoft. Termina de iniciar sesión allí y vuelve."
+ },
+ "msStep1": {
+  "message": "Abre entra.microsoft.com, inicia sesión y ve a App registrations (si lo pide, crea un directorio/cuenta Azure gratuita)."
+ },
+ "msStep2": {
+  "message": "Pulsa New registration y llámala MailHub."
+ },
+ "msStep3": {
+  "message": "Tipos de cuenta: «Any organizational directory and personal Microsoft accounts»."
+ },
+ "msStep4": {
+  "message": "Redirect URI: Public client/native (mobile & desktop) → http://localhost y luego Register."
+ },
+ "msStep5": {
+  "message": "Copia el Application (client) ID y pégalo abajo."
+ },
+ "msTitle": {
+  "message": "Configuración de Outlook / Microsoft"
+ },
+ "nSelected": {
+  "message": "$1 seleccionados"
+ },
+ "nameShown": {
+  "message": "Nombre en MailHub"
+ },
+ "nameShownPlaceholder": {
+  "message": "p. ej. Personal, Trabajo"
+ },
+ "needPassword": {
+  "message": "Introduce la contraseña."
+ },
+ "needServer": {
+  "message": "Introduce el servidor IMAP."
+ },
+ "needsAttention": {
+  "message": "Requiere atención"
+ },
+ "never": {
+  "message": "nunca"
+ },
+ "newEmails": {
+  "message": "$1 correos nuevos"
+ },
+ "noMailboxesText": {
+  "message": "Añade Gmail, Outlook, Yahoo, iCloud o cualquier buzón para ver aquí todo tu correo nuevo."
+ },
+ "noMailboxesTitle": {
+  "message": "Aún no hay buzones"
+ },
+ "noMailboxesYet": {
+  "message": "Aún no hay buzones. Pulsa «Añadir buzón»."
+ },
+ "noSearchResults": {
+  "message": "Nada coincide con tu búsqueda"
+ },
+ "noUnread": {
+  "message": "sin correo no leído"
+ },
+ "noUnreadHere": {
+  "message": "No hay correos no leídos aquí."
+ },
+ "notCheckedYet": {
+  "message": "Aún sin comprobar"
+ },
+ "notInstalled": {
+  "message": "No instalado"
+ },
+ "notifications": {
+  "message": "Avisos"
+ },
+ "notifyNew": {
+  "message": "Mostrar un aviso cuando llega correo"
+ },
+ "open": {
+  "message": "Abrir"
+ },
+ "openDashboard": {
+  "message": "Abrir panel"
+ },
+ "openInWebmail": {
+  "message": "Abrir en el webmail"
+ },
+ "openMailbox": {
+  "message": "Abrir este buzón en una pestaña nueva"
+ },
+ "otherSystems": {
+  "message": "Otros sistemas"
+ },
+ "ownDomain": {
+  "message": "Tu propio dominio"
+ },
+ "password": {
+  "message": "Contraseña"
+ },
+ "paused": {
+  "message": "En pausa"
+ },
+ "port": {
+  "message": "Puerto"
+ },
+ "preview": {
+  "message": "Escuchar"
+ },
+ "privacyNote": {
+  "message": "🔒 Las contraseñas y tokens los guarda el asistente en el almacén de contraseñas del sistema (Administrador de credenciales de Windows, Llavero de macOS o keyring de Linux), nunca en Firefox. Tu correo viaja solo entre tu ordenador y tus proveedores: MailHub no tiene servidores."
+ },
+ "quietHours": {
+  "message": "Horas de silencio (sin avisos) de"
+ },
+ "remove": {
+  "message": "Quitar"
+ },
+ "removed": {
+  "message": "$1 eliminado"
+ },
+ "reply": {
+  "message": "Responder"
+ },
+ "save": {
+  "message": "Guardar"
+ },
+ "saveAndTest": {
+  "message": "Guardar y probar"
+ },
+ "savedButFailed": {
+  "message": "Guardado, pero la prueba falló:"
+ },
+ "savingSecurely": {
+  "message": "Guardando la contraseña de forma segura…"
+ },
+ "searchPlaceholder": {
+  "message": "Buscar remitente o asunto…"
+ },
+ "security": {
+  "message": "Seguridad"
+ },
+ "seeAllN": {
+  "message": "Ver los $1 en el panel"
+ },
+ "selectAll": {
+  "message": "Seleccionar todo"
+ },
+ "serverSettings": {
+  "message": "Ajustes de servidor y webmail"
+ },
+ "settings": {
+  "message": "Ajustes"
+ },
+ "settingsSaved": {
+  "message": "Ajustes guardados"
+ },
+ "setupAol": {
+  "message": "AOL necesita una contraseña de aplicación: Seguridad de la cuenta → Generar contraseña de aplicación."
+ },
+ "setupCustom": {
+  "message": "Usa la contraseña normal del buzón. Revisa los ajustes del servidor abajo (tu proveedor te los puede dar)."
+ },
+ "setupDaum": {
+  "message": "Activa IMAP en los ajustes de Daum Mail y usa tu contraseña."
+ },
+ "setupFastmail": {
+  "message": "Fastmail necesita una contraseña de aplicación: Settings → Privacy & Security → App passwords."
+ },
+ "setupGmail": {
+  "message": "Gmail necesita una contraseña de aplicación (16 letras), no tu contraseña normal. Activa la verificación en dos pasos y créala. Las cuentas de trabajo/escuela (Google Workspace) quizá no lo permitan."
+ },
+ "setupGmx": {
+  "message": "Activa «POP3/IMAP» en los ajustes de GMX (E-Mail → Settings → POP3/IMAP) y usa tu contraseña."
+ },
+ "setupIcloud": {
+  "message": "iCloud necesita una contraseña específica de app: Cuenta de Apple → Inicio de sesión y seguridad → Contraseñas específicas."
+ },
+ "setupM365": {
+  "message": "Cuenta de Microsoft 365 de trabajo o escuela: inicia sesión con Microsoft. Tu organización quizá deba permitir MailHub."
+ },
+ "setupMailru": {
+  "message": "Mail.ru necesita una contraseña para apps externas: Seguridad → Contraseñas para aplicaciones externas."
+ },
+ "setupNaver": {
+  "message": "Activa IMAP en Naver Mail. Con verificación en dos pasos, usa una contraseña de aplicación."
+ },
+ "setupNetease": {
+  "message": "Activa IMAP en 163/126 y usa el código de autorización (授权码) como contraseña."
+ },
+ "setupOutlook": {
+  "message": "No hace falta contraseña: inicias sesión en la página de Microsoft tras guardar."
+ },
+ "setupProton": {
+  "message": "Proton Mail funciona con la app gratuita Proton Mail Bridge. Instálala, inicia sesión y usa la contraseña IMAP que muestra."
+ },
+ "setupQq": {
+  "message": "Activa IMAP en QQ Mail y usa el código de autorización (授权码) como contraseña."
+ },
+ "setupWebde": {
+  "message": "Activa «POP3/IMAP» en los ajustes de WEB.DE y usa tu contraseña."
+ },
+ "setupYahoo": {
+  "message": "Yahoo necesita una contraseña de aplicación: Seguridad de la cuenta → Generar contraseña de aplicación."
+ },
+ "setupYandex": {
+  "message": "Yandex necesita una contraseña de aplicación (tipo Correo) e IMAP activado."
+ },
+ "setupZoho": {
+  "message": "Activa IMAP en Zoho Mail. Con doble factor, usa una contraseña de aplicación."
+ },
+ "showImages": {
+  "message": "Mostrar imágenes"
+ },
+ "signInMicrosoft": {
+  "message": "Iniciar sesión con Microsoft"
+ },
+ "sound": {
+  "message": "Sonido"
+ },
+ "soundBell": {
+  "message": "Campana"
+ },
+ "soundChime": {
+  "message": "Campanilla"
+ },
+ "soundNone": {
+  "message": "Ninguno"
+ },
+ "soundPop": {
+  "message": "Pop"
+ },
+ "spam": {
+  "message": "Spam"
+ },
+ "speakIntro": {
+  "message": "Correo de $1. Asunto: $2"
+ },
+ "srcGuess": {
+  "message": "Ajustes deducidos del dominio: prueba para confirmar."
+ },
+ "srcIspdb": {
+  "message": "Ajustes encontrados en la base de datos de proveedores de Thunderbird."
+ },
+ "srcKnown": {
+  "message": "Ajustes completados automáticamente."
+ },
+ "srcMx": {
+  "message": "Reconocido por los servidores de correo de tu dominio."
+ },
+ "srcNotFound": {
+  "message": "No se encontraron los ajustes: completa el servidor abajo."
+ },
+ "srcProvider": {
+  "message": "Ajustes publicados por tu proveedor de correo."
+ },
+ "statusOk": {
+  "message": "$1 no leídos · comprobado $2"
+ },
+ "subtitleLine": {
+  "message": "$1 no leídos · última comprobación $2"
+ },
+ "support": {
+  "message": "Ayuda y sugerencias"
+ },
+ "test": {
+  "message": "Probar"
+ },
+ "testOk": {
+  "message": "$1 funciona ($2 carpetas)"
+ },
+ "testing": {
+  "message": "Probando $1…"
+ },
+ "testingConnection": {
+  "message": "Probando la conexión…"
+ },
+ "to": {
+  "message": "Para"
+ },
+ "tooBigNote": {
+  "message": "Este correo es muy grande; puede faltar una parte."
+ },
+ "truncatedNote": {
+  "message": "Se muestran los 50 no leídos más nuevos por carpeta. Abre el buzón para ver más."
+ },
+ "tryAnotherWord": {
+  "message": "Prueba otra palabra."
+ },
+ "unreadCount": {
+  "message": "$1 no leídos"
+ },
+ "username": {
+  "message": "Usuario"
+ },
+ "usernamePlaceholder": {
+  "message": "normalmente tu correo"
+ },
+ "webmailAddress": {
+  "message": "Dirección del webmail (lo que abre «Abrir»)"
+ },
+ "yourMailboxes": {
+  "message": "Tus buzones"
+ }
+}

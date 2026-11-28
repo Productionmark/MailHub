@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="css/base.css">
+  <style>
+    body { width: 420px; background: var(--panel); }
+    header { display: flex; align-items: center; justify-content: space-between; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+    header .brand { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15px; }
+    header img { width: 22px; height: 22px; }
+    #total { font-size: 12px; color: var(--muted); font-weight: 400; }
+    .hdr-btns { display: flex; gap: 2px; }
+    .accs { display: flex; gap: 6px; padding: 8px 12px; overflow-x: auto; border-bottom: 1px solid var(--line); }
+    .acc-chip { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px 3px 8px; font-size: 12px; cursor: pointer; white-space: nowrap; background: var(--panel); color: var(--fg); }
+    .acc-chip:hover { background: var(--hover); }
+    .acc-chip .n { font-weight: 700; }
+    .acc-chip.err { border-color: var(--red); color: var(--red); }
+    .acc-chip.paused { opacity: .5; }
+    .msgs { max-height: 400px; overflow-y: auto; }
+    .m { display: grid; grid-template-columns: 4px 1fr auto; gap: 10px; padding: 9px 12px; border-bottom: 1px solid var(--line); cursor: pointer; position: relative; }
+    .m:hover { background: var(--hover); }
+    .m .bar { width: 4px; border-radius: 2px; }
+    .m .txt { min-width: 0; }
+    .m .who { font-weight: 600; font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .m .subj { font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .m .snip { font-size: 12px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .m .when { font-size: 11px; color: var(--muted); white-space: nowrap; }
+    .m .qa { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); display: none; gap: 3px; background: var(--panel); padding: 3px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+    .m:hover .qa { display: flex; }
+    .m:hover .when { visibility: hidden; }
+    .qa button { padding: 3px 7px; }
+    .foot { display: flex; gap: 8px; padding: 10px 12px; }
+    .foot button { flex: 1; justify-content: center; }
+    .empty { padding: 26px 16px; text-align: center; color: var(--muted); }
+    .more { text-align: center; font-size: 12px; padding: 8px; color: var(--accent); cursor: pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="icons/icon.svg" alt=""> MailHub <span id="total"></span></div>
+    <div class="hdr-btns">
+      <button id="compose" class="ghost icon" data-i18n-title="compose">✎</button>
+      <button id="refresh" class="ghost icon" data-i18n-title="checkNow">⟳</button>
+      <button id="manage" class="ghost icon" data-i18n-title="accountsAndSettings">⚙</button>
+    </div>
+  </header>
+  <div class="accs" id="accs"></div>
+  <div class="msgs" id="msgs"></div>
+  <div class="foot">
+    <button id="dashboard" class="primary" data-i18n="openDashboard"></button>
+  </div>
+  <script src="lib/config.js"></script>
+  <script src="lib/providers.js"></script>
+  <script src="lib/common.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
